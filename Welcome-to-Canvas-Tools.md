@@ -1,4 +1,4 @@
-# Canvas Tools is a GitHub Repository created to help modify the Canvas LMS
+## Canvas Tools is a GitHub Repository created to help modify the Canvas LMS
 
 ``
 
